@@ -1,0 +1,4 @@
+interface:
+  display_name: "File Memory"
+  short_description: "用项目内 Markdown 持久化任务进度与研究笔记"
+  default_prompt: "Use $file-memory to initialize or resume persistent project progress."
